@@ -12,6 +12,7 @@
 ![SessionForm](https://github.com/Lawrenccee/TeaMi/blob/master/img/wireframes/SessionForm.png)
 
 ## Messenger Page
+* Settings/Logout
 * FriendSearch
 * FriendsContainer
   * Friends
