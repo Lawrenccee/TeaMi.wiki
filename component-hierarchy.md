@@ -16,5 +16,6 @@
   * Friends
 * MessagesContainer
   * Messages
+    * MessgesListItem
 * FriendInfoContainer
   * FriendInfo
