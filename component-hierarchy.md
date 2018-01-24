@@ -2,9 +2,9 @@
 
 ## General
 * App
+  * Header
   * MainPage
-  * Footer
-
+  
 ## Session Form
 * SessionFormContainer
   * SessionForm
