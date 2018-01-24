@@ -28,3 +28,11 @@
       * FriendInfoPicturesItem
 
 ![Messages](https://github.com/Lawrenccee/TeaMi/blob/master/img/wireframes/Messages.png)
+
+## Settings Modal
+* SettingsModalContainer
+  * SettingsModal
+    * ProfilePicture
+    * Emoji
+
+![Settings](https://github.com/Lawrenccee/TeaMi/blob/master/img/wireframes/Settings.png)
