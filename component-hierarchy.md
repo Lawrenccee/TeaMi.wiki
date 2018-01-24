@@ -14,8 +14,11 @@
 ## Messenger Page
 * FriendsContainer
   * Friends
+    * FriendsListItem
 * MessagesContainer
   * Messages
     * MessgesListItem
 * FriendInfoContainer
   * FriendInfo
+    * FriendInfoProfile
+    * FriendInfoPictures
