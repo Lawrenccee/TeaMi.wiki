@@ -17,8 +17,12 @@
     * FriendsListItem
 * MessagesContainer
   * Messages
-    * MessgesListItem
+    * MessagesListItem
 * FriendInfoContainer
   * FriendInfo
     * FriendInfoProfile
+    * FriendInfoOptions
     * FriendInfoPictures
+      * FriendInfoPicturesItem
+
+![Messages](https://github.com/Lawrenccee/TeaMi/blob/master/img/wireframes/Messages.png)
