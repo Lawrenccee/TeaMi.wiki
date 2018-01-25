@@ -52,7 +52,7 @@
         member_ids: [11, 23],
         preview: "first message goes here"
       }
-    },
+    }
   },
   ui: {
     loading: true/false
