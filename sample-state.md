@@ -21,17 +21,20 @@
       11: {
         id: 11,
         username: "lawrence",
-        img_url: "insert profile pic here"
+        img_url: "insert profile pic here",
+        friend_ids: [23, 25]
       }
       23: {
         id: 23,
         username: "peter",
-        img_url: "insert profile pic here"
+        img_url: "insert profile pic here",
+        friend_ids: [11]
       },
       25: {
         id: 25,
         username: "chris",
-        img_url: "insert profile pic here"
+        img_url: "insert profile pic here",
+        friend_ids: [11]
       }
     }
   },
