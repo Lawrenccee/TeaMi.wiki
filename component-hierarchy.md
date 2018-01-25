@@ -20,7 +20,7 @@
 * MessagesContainer
   * Messages
     * MessagesListItem
-* FriendInfoContainer
+* FriendInfoContainer (Bonus)
   * FriendInfo
     * FriendInfoProfile
     * FriendInfoOptions
@@ -29,7 +29,7 @@
 
 ![Messages](https://github.com/Lawrenccee/TeaMi/blob/master/img/wireframes/Messages.png)
 
-## Settings Modal
+## Settings Modal (Bonus)
 * SettingsModalContainer
   * SettingsModal
     * ProfilePicture
