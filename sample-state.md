@@ -7,12 +7,14 @@
       1: {
         id: 1,
         body: "Send a message through TeaMi",
+        image_url: "send milk tea picture",
         sender_id: 11,
         receiver_id: 25,
       },
       2: {
         id: 2,
         body: "I will also send a message through TeaMi",
+        image_url: "",
         sender_id: 25,
         receiver_id: 11,
       }
