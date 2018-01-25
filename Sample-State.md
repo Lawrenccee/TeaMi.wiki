@@ -36,19 +36,19 @@
         img_url: "insert profile pic here",
       }
     },
-    // groups subscribed to, groups are 2 or more people
-    groups: {
+    // chats subscribed to, groups are 2 or more people
+    chats: {
       1: {
         id: 1,
         name: "cool kids",
-        group_pic: "picture url",
+        chat_pic: "picture url",
         member_ids: [11, 23, 25],
         preview: "first message goes here"
       },
       2: {
         id: 2,
         name: "peter",
-        group_pic: "picture url",
+        chat_pic: "picture url",
         member_ids: [11, 23],
         preview: "first message goes here"
       }
