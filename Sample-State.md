@@ -1,4 +1,4 @@
-# Sample State
+# TeaMi Sample State
 
 ```javascript
 {
