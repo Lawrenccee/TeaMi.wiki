@@ -23,17 +23,26 @@
       11: {
         id: 11,
         username: "lawrence",
-        img_url: "insert profile pic here"
+        img_url: "insert profile pic here",
+        groups: [1]
       }
       23: {
         id: 23,
         username: "peter",
-        img_url: "insert profile pic here"
+        img_url: "insert profile pic here",
+        groups: [1]
       },
       25: {
         id: 25,
         username: "chris",
-        img_url: "insert profile pic here"
+        img_url: "insert profile pic here",
+        groups: [1]
+      }
+    },
+    groups: {
+      1: {
+        id: 1,
+        member_ids: [11, 23, 25]
       }
     }
   },
