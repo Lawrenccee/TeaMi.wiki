@@ -45,13 +45,28 @@
         id: 2,
         member_ids: [11, 23]
       }
+    },
+    friends: {
+      byUserId: {
+        11: {
+          25: {
+            id: 25,
+            username: "chris"
+          },
+          23: {
+            id: 23,
+            username: "peter"
+          }
+        }
+      }  
     }
   },
   ui: {
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"]
+    login: ["Incorrect username/password combination"],
+    message: ["message not sent, try again"]
   },
   session: {
     currentUserId: 11
