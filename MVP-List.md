@@ -1,4 +1,4 @@
-# MVP List
+# TeaMi MVP List
 
 **Project: Facebook Messenger Clone**
 
