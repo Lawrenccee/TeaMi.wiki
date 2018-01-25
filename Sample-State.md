@@ -9,14 +9,12 @@
         body: "Send a message through TeaMi",
         image_url: "send milk tea picture",
         sender_id: 11,
-        receiver_id: 25,
       },
       2: {
         id: 2,
         body: "I will also send a message through TeaMi",
         image_url: "",
         sender_id: 25,
-        receiver_id: 11,
       }
     },
     users: {
@@ -47,18 +45,16 @@
       }
     },
     friends: {
-      byUserId: {
-        11: {
-          25: {
-            id: 25,
-            username: "chris"
-          },
-          23: {
-            id: 23,
-            username: "peter"
-          }
+      {
+        25: {
+          id: 25,
+          username: "chris"
+        },
+        23: {
+          id: 23,
+          username: "peter"
         }
-      }  
+      }
     }
   },
   ui: {
