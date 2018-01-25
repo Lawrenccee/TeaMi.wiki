@@ -3,6 +3,7 @@
 ```javascript
 {
   entities: {
+    // current group messages
     messages: {
       1: {
         id: 1,
@@ -17,6 +18,7 @@
         sender_id: 25,
       }
     },
+    // users on the sidebar that can be searched through
     users: {
       11: {
         id: 11,
@@ -34,28 +36,23 @@
         img_url: "insert profile pic here",
       }
     },
+    // groups subscribed to, groups are 2 or more people
     groups: {
       1: {
         id: 1,
-        member_ids: [11, 23, 25]
+        name: "cool kids",
+        group_pic: "picture url",
+        member_ids: [11, 23, 25],
+        preview: "first message goes here"
       },
       2: {
         id: 2,
-        member_ids: [11, 23]
+        name: "peter",
+        group_pic: "picture url",
+        member_ids: [11, 23],
+        preview: "first message goes here"
       }
     },
-    friends: {
-      {
-        25: {
-          id: 25,
-          username: "chris"
-        },
-        23: {
-          id: 23,
-          username: "peter"
-        }
-      }
-    }
   },
   ui: {
     loading: true/false
