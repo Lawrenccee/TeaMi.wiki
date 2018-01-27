@@ -3,28 +3,30 @@
 ```javascript
 {
   entities: {
-    // current group messages
+    // current chat
     messages: {
       1: {
         id: 1,
         body: "Send a message through TeaMi",
         image_url: "send milk tea picture",
         sender_id: 11,
+        created_at: '10/11/2018 11:30pm'
       },
       2: {
         id: 2,
         body: "I will also send a message through TeaMi",
         image_url: "",
         sender_id: 25,
+        created_at: '10/11/2018 11:30pm'
       }
     },
-    // users on the sidebar that can be searched through
+    // users in the chat
     users: {
       11: {
         id: 11,
         username: "lawrence",
         img_url: "insert profile pic here",
-      }
+      },
       23: {
         id: 23,
         username: "peter",
@@ -36,21 +38,22 @@
         img_url: "insert profile pic here",
       }
     },
-    // chats subscribed to, groups are 2 or more people
+    // chats you have
     chats: {
       1: {
         id: 1,
         name: "cool kids",
         chat_pic: "picture url",
-        member_ids: [11, 23, 25],
-        preview: "first message goes here"
+        preview: "first message goes here",
+        timestamp: "10/11/2018 11:30pm",
+        member_ids: [11, 23, 25] // This is the current chat open
       },
       2: {
         id: 2,
         name: "peter",
         chat_pic: "picture url",
-        member_ids: [11, 23],
-        preview: "first message goes here"
+        preview: "this is the most recent message",
+        timestamp: "10/11/2018 11:30pm"
       }
     }
   },
