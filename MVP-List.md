@@ -2,28 +2,28 @@
 
 TeaMí is a clone of Facebook Messenger, which is a social media app that allows users to send messages and pictures to their friends in real time.
 
-## 1. Hosting on Heroku (0.5 days)
+### 1. Hosting on Heroku (0.5 days)
 
-## 2. New account creation, login, and guest/demo login (2 days)
+### 2. New account creation, login, and guest/demo login (2 days)
 
-## 3. Messages (2 days)
+### 3. Messages (2 days)
 * Users will be able to send real-time messages to each other
 
-## 4. Chats (2 days)
+### 4. Chats (2 days)
 * Users will be able to make chats with other users
 
-## 5. Search Users and Chats (1 day)
+### 5. Search Users and Chats (1 day)
 * Users will be able to search for specific users and chats
 
-## 6. Send Pictures (1 day)
+### 6. Send Pictures (1 day)
 * Users will be able to send pictures to each other
 
-## 7. A production README (0.5 days)
+### 7. A production README (0.5 days)
 
 ***
 
-### Bonus: Milk Tea Styling
-### Bonus: The web app will be mobile friendly
+#### Bonus: Milk Tea Styling
+#### Bonus: The web app will be mobile friendly
 
 <!-- ## 4. Bonus: The web app will be mobile friendly. -->
 
