@@ -1,38 +1,90 @@
-# TeaMi Component Hierarchy
+## Functional Component Hierarchy
 
-## General
-* App
-  * Header
-  * MainPage
-  
-## Session Form
-* SessionFormContainer
-  * SessionForm
+* `Root`
+  * `App`
+    * `MainPage`
+    * `Footer`
+      * `GitHub`
+      * `LinkedIn`
 
-![SessionForm](https://github.com/Lawrenccee/TeaMi/blob/master/img/wireframes/SessionForm.png)
+**Note**: All components are rendered inside of `MainPage`
 
-## Messenger Page
-* Settings/Logout
-* FriendSearch
-* FriendsContainer
-  * Friends
-    * FriendsListItem
-* MessagesContainer
-  * Messages
-    * MessagesListItem
-* FriendInfoContainer (Bonus)
-  * FriendInfo
-    * FriendInfoProfile
-    * FriendInfoOptions
-    * FriendInfoPictures
-      * FriendInfoPicturesItem
+## Session
 
-![Messages](https://github.com/Lawrenccee/TeaMi/blob/master/img/wireframes/Messages.png)
+* `SessionFormContainer` + `SessionForm`
+  * Route: `/#/login` and `/#/signup`
+  * State: errors.login
 
-## Settings Modal (Bonus)
-* SettingsModalContainer
-  * SettingsModal
-    * ProfilePicture
-    * Emoji
+## Chat
 
-![Settings](https://github.com/Lawrenccee/TeaMi/blob/master/img/wireframes/Settings.png)
+* NavContainer
+  * Logout
+  * TeaMí
+  * New Chat Button
+
+* ChatListContainer
+  * Route: /#/
+  * State: chats
+  * Components:
+    * ChatsSearch
+    * ChatList
+      * ChatListItem
+        * Profile Pic
+        * Chat Name
+        * Timestamp
+        * Most Recent Message
+
+* ChatHeaderContainer + ChatHeader
+  * Route: /#/chats/:chatId
+  * State: chats.chatId
+  * Name of Chat
+  * HideSideBar Button
+
+* MessageContainer
+  * Route: /#/chats/:chatId
+  * State: messages, ui
+  * Components:
+    * MessageForm
+      * MessageInput
+      * Upload Picture Button
+    * MessageListContainer
+      * MessageListItem
+        * State: messages.messageId
+        * Profile Pic
+        * Message
+        * Timestamp
+
+* ChatInfoContainer
+  * Routes: /#/chats/:chatId
+  * State: chats.chatId, ui
+  * Components:
+    * ChatInfo
+      * Chat Picture
+      * Chat Name
+    * MyInfo
+      * GitHub
+      * LinkedIn
+    * UserSearch
+    * ChatMemberList
+      * Components:
+        * ChatMemberListItem
+          * Profile Pic
+          * Name
+
+## UsersSearch (reused for creating a new chat)
+
+* UserSearchIndexContainer + UserSearchIndex
+  * Route: /#/
+  * State: ui
+  * Components:
+    * UserSearchIndexItem
+    * State: none (will be made with separate ajax)
+
+## ChatsSearch
+
+* ChatSearchIndexContainer + ChatSearchIndex
+  * Route: /#/
+  * State: ui
+  * Components:
+    * ChatSearchIndexItem
+    * State: none (will be made with separate ajax)
