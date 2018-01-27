@@ -4,12 +4,13 @@
 * `/login`
 * `/signup`
 * `/chats` - goes to id of most recent chat
-* `/chats/:id`
+* `/chats/:chatId`
 
 ## API Endpoints
 
 ### users
 * `GET /api/users` - returns info for user search
+* `GET /api/users/:userId` - get user Info
 * `POST /api/users` - sign up
 
 ### session
@@ -23,6 +24,5 @@
 * `PATCH/PUT /api/chats/:id` - update specific chat
 
 ### messages
-* `GET /api/messages` - get most recent message of each chat to show in sidebar
 * `GET /api/chats/:id/messages` - get messages of chat
 * `POST /api/chats/:id/messages` - add new message to chat
