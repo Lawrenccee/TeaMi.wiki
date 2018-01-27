@@ -1,8 +1,8 @@
 # TeaMi MVP List
 
-**Project: Facebook Messenger Clone**
+**Project: TeaMí a Facebook Messenger Clone**
 
-**Summary:** Facebook Messenger is a social media app that allows users to send messages and pictures to their friends in real time.
+**Summary:** TeaMí is a clone of Facebook Messenger, which is a social media app that allows users to send messages and pictures to their friends in real time.
 
 **Key Feature Set:**
 
