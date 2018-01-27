@@ -13,78 +13,77 @@
 
 * `SessionFormContainer` + `SessionForm`
   * Route: `/#/login` and `/#/signup`
-  * State: errors.login
+  * State: `errors.login`
 
 ## Chat
 
-* NavContainer
+* `NavContainer`
   * Logout
   * TeaMí
   * New Chat Button
 
-* ChatListContainer
-  * Route: /#/
-  * State: chats
+* `ChatListContainer`
+  * Route: `/#/`
+  * State: `chats`
   * Components:
-    * ChatsSearch
-    * ChatList
-      * ChatListItem
+    * `ChatsSearch`
+    * `ChatList`
+      * `ChatListItem`
         * Profile Pic
         * Chat Name
         * Timestamp
         * Most Recent Message
 
-* ChatHeaderContainer + ChatHeader
-  * Route: /#/chats/:chatId
-  * State: chats.chatId
+* `ChatHeaderContainer` + `ChatHeader`
+  * Route: `/#/chats/:chatId`
+  * State: `chats.chatId`
   * Name of Chat
   * HideSideBar Button
 
-* MessageContainer
-  * Route: /#/chats/:chatId
-  * State: messages, ui
+* `MessageContainer`
+  * Route: `/#/chats/:chatId`
+  * State: `messages`, `ui`
   * Components:
-    * MessageForm
+    * `MessageForm`
       * MessageInput
       * Upload Picture Button
-    * MessageListContainer
-      * MessageListItem
-        * State: messages.messageId
+    * `MessageListContainer`
+      * `MessageListItem`
+        * State: `messages.messageId`
         * Profile Pic
         * Message
         * Timestamp
 
-* ChatInfoContainer
-  * Routes: /#/chats/:chatId
-  * State: chats.chatId, ui
+* `ChatInfoContainer`
+  * Routes: `/#/chats/:chatId`
+  * State: `chats.chatId`, `ui`
   * Components:
-    * ChatInfo
+    * `ChatInfo`
       * Chat Picture
       * Chat Name
-    * MyInfo
-      * GitHub
-      * LinkedIn
-    * UserSearch
-    * ChatMemberList
-      * Components:
-        * ChatMemberListItem
-          * Profile Pic
-          * Name
+    * `MyInfo`
+      * `GitHub`
+      * `LinkedIn`
+    * `UserSearch`
+    * `ChatMemberList`
+      * `ChatMemberListItem`
+        * Profile Pic
+        * Name
 
 ## UsersSearch (reused for creating a new chat)
 
-* UserSearchIndexContainer + UserSearchIndex
-  * Route: /#/
-  * State: ui
+* `UserSearchIndexContainer` + `UserSearchIndex`
+  * Route: `/#/`
+  * State: `ui`
   * Components:
-    * UserSearchIndexItem
+    * `UserSearchIndexItem`
     * State: none (will be made with separate ajax)
 
 ## ChatsSearch
 
-* ChatSearchIndexContainer + ChatSearchIndex
-  * Route: /#/
-  * State: ui
+* `ChatSearchIndexContainer` + `ChatSearchIndex`
+  * Route: `/#/`
+  * State: `ui`
   * Components:
-    * ChatSearchIndexItem
+    * `ChatSearchIndexItem`
     * State: none (will be made with separate ajax)
