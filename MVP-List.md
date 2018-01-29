@@ -15,8 +15,8 @@ TeaMí is a clone of Facebook Messenger, which is a social media app that allows
 ### 5. Search Users and Chats (1 day)
 * Users will be able to search for specific users and chats
 
-### 6. Send Pictures (1 day)
-* Users will be able to send pictures to each other
+### 6. Send GIFs (1 day)
+* Users will be able to send Gifs to each other through the GIPHY API
 
 ### 7. A production README (0.5 days)
 
