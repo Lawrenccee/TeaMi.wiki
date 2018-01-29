@@ -32,7 +32,7 @@
 
 * `member_id` references `users`
 * `chat_id` references `chats`
-* index on [:chat_id, :member_id], unique: true
+* index on `[:chat_id, :member_id], unique: true`
 
 ## `messages`
 | column name       | data type     | details                                 |
