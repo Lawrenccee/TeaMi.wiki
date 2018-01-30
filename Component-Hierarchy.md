@@ -14,6 +14,9 @@
 * `SessionFormContainer` + `SessionForm`
   * Route: `/#/login` and `/#/signup`
   * State: `errors.login`
+  * Sign In
+  * Sign Up
+  * Demo Sign In
 
 ## Chat
 
@@ -69,6 +72,16 @@
       * `ChatMemberListItem`
         * Profile Pic
         * Name
+
+## NewChat
+
+* `NewChatContainer`
+* Routes: `/#/chats/new`
+* State: `none`
+* Components:
+  * `NewChatHeader`
+    * `UserSearch`
+  *  `NewChatMain`
 
 ## UsersSearch (reused for creating a new chat)
 
