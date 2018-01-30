@@ -61,9 +61,9 @@
     * `ChatInfo`
       * Chat Picture
       * Chat Name
-    * `MyInfo`
-      * `GitHub`
-      * `LinkedIn`
+    * `UserInfo`
+      * `Teami Profile (GitHub)`
+      * `Favorite Tea (LinkedIn)`
     * `UserSearch`
     * `ChatMemberList`
       * `ChatMemberListItem`
