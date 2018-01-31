@@ -17,7 +17,7 @@
 |-------------------|:-------------:|:---------------------------|
 | `id`              | integer       | not null, primary key      |
 | `name`            | string        | not null, indexed          |
-| `profile_pic`     | string        |                            |
+| `chat_pic_url`    | string        |                            |
 | `created_at`      | datetime      | not null, unique, indexed  |
 | `updated_at`      | datetime      | not null, unique, indexed  |
 
