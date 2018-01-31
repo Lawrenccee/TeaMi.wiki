@@ -39,12 +39,12 @@
 |-------------------|:-------------:|:----------------------------------------|
 | `id`              | integer       | not null, primary key                   |
 | `body`            | string        | not null*                               |
-| `img_url`         | string        | not null*                               |
+| `giphy_url`       | string        | not null*                               |
 | `author_id`       | integer       | not_null, indexed, foreign key          |
 | `chat_id`         | integer       | not_null, indexed, foreign key          |
 | `created_at`      | datetime      | not null, unique, indexed               |
 | `updated_at`      | datetime      | not null, unique, indexed               |
 
-* either the `body` or `img_url` must be filled, but not both *
+* either the `body` or `giphy_url` must be filled, but not both *
 * `author_id` references `users`
 * `chat_id` references `chats`
