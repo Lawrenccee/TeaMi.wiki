@@ -19,7 +19,7 @@
 * `DELETE /api/session` - logout
 
 ### chatMembership
-* `POST /api/chatMembership` - add member to a chat
+* `POST /api/chatMembership` - add member to an existing chat
 
 ### chats
 * `GET /api/chats` - get chats of user to show in sidebar
