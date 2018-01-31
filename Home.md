@@ -2,7 +2,7 @@ Welcome to the TeaMi wiki!
 
 # TeaMi Proposal
 
-[TeaMi Heroku](https://www.messenger.com) (this link doesn't work yet)
+[TeaMi Heroku](https://tea-mi.herokuapp.com) (Live-In Progress)
 
 + [MVP List](mvp-list)
 + [Schema](schema)
