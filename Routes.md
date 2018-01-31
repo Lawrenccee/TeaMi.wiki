@@ -4,6 +4,7 @@
 * `/login`
 * `/signup`
 * `/chats` - goes to id of most recent chat
+* `/chats/new` - create a new chat view
 * `/chats/:chatId`
 
 ## API Endpoints
