@@ -45,6 +45,6 @@
 | `created_at`      | datetime      | not null, unique, indexed               |
 | `updated_at`      | datetime      | not null, unique, indexed               |
 
-* either the `body` or `img_url` must be filled, but not both
+* either the `body` or `img_url` must be filled, but not both *
 * `author_id` references `users`
 * `chat_id` references `chats`
