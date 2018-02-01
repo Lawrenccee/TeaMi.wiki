@@ -38,7 +38,7 @@
 | column name       | data type     | details                                 |
 |-------------------|:-------------:|:----------------------------------------|
 | `id`              | integer       | not null, primary key                   |
-| `body`            | string        | not null*                               |
+| `body`            | text          | not null*                               |
 | `giphy_url`       | string        | not null*                               |
 | `author_id`       | integer       | not_null, indexed, foreign key          |
 | `chat_id`         | integer       | not_null, indexed, foreign key          |
