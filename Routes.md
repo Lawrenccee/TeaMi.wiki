@@ -19,14 +19,11 @@
 * `GET /api/session` - login
 * `DELETE /api/session` - logout
 
-### chatMembership
-* `POST /api/chatMembership` - add member to an existing chat
-
 ### chats
 * `GET /api/chats` - get chats of user to show in sidebar
 * `POST /api/chats` - create a new chat
 * `GET /api/chats/:id` - get specific chat to show, and messages
-* `PATCH/PUT /api/chats/:id` - change chat name/image
+* `PATCH/PUT /api/chats/:id` - change chat name/image, add members
 
 ### messages
 * `POST /api/chats/:id/messages` - add new message to chat
