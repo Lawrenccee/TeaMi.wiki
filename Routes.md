@@ -25,7 +25,7 @@
 ### chats
 * `GET /api/chats` - get chats of user to show in sidebar
 * `POST /api/chats` - create a new chat
-* `GET /api/chats/:id` - get specific chat to show
+* `GET /api/chats/:id` - get specific chat to show, and messages
 * `PATCH/PUT /api/chats/:id` - change chat name/image
 
 ### messages
