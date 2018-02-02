@@ -20,17 +20,14 @@
 
 ## Chat
 
-* `ChatContainer` will hold all of these elements
-  * Route: `/#/chats/:id`
-  * State: `chats`
-
 * `NavContainer`
+  * Route: `/#/chats`
   * Logout
   * TeaMí
   * New Chat Button
 
 * `ChatListContainer`
-  * Route: `/#/`
+  * Route: `/#/chats`
   * State: `chats`
   * Components:
     * `ChatsSearch`
@@ -41,41 +38,47 @@
         * Timestamp
         * Most Recent Message
 
-* `ChatHeaderContainer` + `ChatHeader`
-  * Route: `/#/chats/:chatId`
-  * State: `chats.chatId`
-  * Name of Chat
-  * HideSideBar Button
+## Existing Chat
 
-* `MessageContainer`
-  * Route: `/#/chats/:chatId`
-  * State: `messages`, `ui`
+* `ChatContainer`
+  * Route: `/#/chats/:id`
+  * State: `chats`
   * Components:
-    * `MessageForm`
-      * MessageInput
-      * Upload Picture Button
-    * `MessageListContainer`
-      * `MessageListItem`
-        * State: `messages.messageId`
-        * Profile Pic
-        * Message
-        * Timestamp
+    * `ChatHeaderContainer` + `ChatHeader`
+      * Route: `/#/chats/:chatId`
+      * State: `chats.chatId`
+      * Name of Chat
+      * HideSideBar Button
 
-* `ChatInfoContainer`
-  * Routes: `/#/chats/:chatId`
-  * State: `chats.chatId`, `ui`
-  * Components:
-    * `ChatInfo`
-      * Chat Picture
-      * Chat Name
-    * `UserInfo`
-      * `Teami Profile (GitHub)`
-      * `Favorite Tea (LinkedIn)`
-    * `UserSearch`
-    * `ChatMemberList`
-      * `ChatMemberListItem`
-        * Profile Pic
-        * Name
+    * `MessageContainer`
+      * Route: `/#/chats/:chatId`
+      * State: `messages`, `ui`
+      * Components:
+        * `MessageForm`
+          * MessageInput
+          * Upload Picture Button
+        * `MessageListContainer`
+          * `MessageListItem`
+            * State: `messages.messageId`
+            * Profile Pic
+            * Message
+            * Timestamp
+
+    * `ChatInfoContainer`
+      * Routes: `/#/chats/:chatId`
+      * State: `chats.chatId`, `ui`
+      * Components:
+        * `ChatInfo`
+          * Chat Picture
+          * Chat Name
+        * `UserInfo`
+          * `Teami Profile (GitHub)`
+          * `Favorite Tea (LinkedIn)`
+        * `UserSearch`
+        * `ChatMemberList`
+          * `ChatMemberListItem`
+            * Profile Pic
+            * Name
 
 ## NewChat
 
@@ -90,7 +93,7 @@
 ## UsersSearch (reused for creating a new chat)
 
 * `UserSearchIndexContainer` + `UserSearchIndex`
-  * Route: `/#/`
+  * Route: `/#/chats/:id` and `/#/chats/new`
   * State: `ui`
   * Components:
     * `UserSearchIndexItem`
@@ -99,7 +102,7 @@
 ## ChatsSearch
 
 * `ChatSearchIndexContainer` + `ChatSearchIndex`
-  * Route: `/#/`
+  * Route: `/#/chats`
   * State: `ui`
   * Components:
     * `ChatSearchIndexItem`
