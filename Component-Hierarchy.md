@@ -20,6 +20,10 @@
 
 ## Chat
 
+* `ChatContainer` will hold all of these elements
+  * Route: `/#/chats/:id`
+  * State: `chats`
+
 * `NavContainer`
   * Logout
   * TeaMí
