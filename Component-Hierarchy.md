@@ -40,8 +40,9 @@
 
 ## Existing Chat
 
-* `Chat`
+* `ChatContainer + Chat`
   * Route: `/#/chats/:id`
+  * State: `chats`
   * Components:
     * `ChatHeaderContainer` + `ChatHeader`
       * Route: `/#/chats/:chatId`
@@ -51,7 +52,7 @@
 
     * `MessageContainer`
       * Route: `/#/chats/:chatId`
-      * State: `messages`, `ui`
+      * State: `chat messages`, `ui`
       * Components:
         * `MessageForm`
           * MessageInput
