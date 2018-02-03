@@ -40,7 +40,7 @@
 
 ## Existing Chat
 
-* `ChatContainer`
+* `Chat`
   * Route: `/#/chats/:id`
   * State: `chats`
   * Components:
