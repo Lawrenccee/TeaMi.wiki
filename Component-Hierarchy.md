@@ -42,7 +42,6 @@
 
 * `Chat`
   * Route: `/#/chats/:id`
-  * State: `chats`
   * Components:
     * `ChatHeaderContainer` + `ChatHeader`
       * Route: `/#/chats/:chatId`
