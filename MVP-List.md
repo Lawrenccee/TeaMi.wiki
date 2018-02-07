@@ -22,6 +22,8 @@ TeaMí is a clone of Facebook Messenger, which is a social media app that allows
 
 ***
 
+#### Bonus: Edit Username and Chat Names
+#### Bonus: Upload profile pictures
 #### Bonus: Milk Tea Styling
 #### Bonus: The web app will be mobile friendly
 
